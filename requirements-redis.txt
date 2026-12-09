@@ -1,0 +1,3 @@
+-r requirements.txt
+redis==8.2.0
+rq==2.12.0

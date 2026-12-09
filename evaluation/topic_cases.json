@@ -1,0 +1,703 @@
+[
+  {
+    "id": "huawei-two",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查本地新闻：11月24日的华为鸿蒙和昇腾各有什么消息？逐项给出处，没找到也写出来。",
+    "arguments": {
+      "since": "2026-11-24",
+      "until": "2026-11-24",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "华为鸿蒙",
+          "direct": [
+            "华为 鸿蒙"
+          ],
+          "background": []
+        },
+        {
+          "name": "昇腾",
+          "direct": [
+            "昇腾"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "华为鸿蒙": {
+        "status": "direct_match",
+        "ids": [
+          31976
+        ]
+      },
+      "昇腾": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  },
+  {
+    "id": "huawei-context",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。11月27日本地有没有昇腾消息？另外把云南绿电直连算力中心单列为行业背景；不要把它算成昇腾消息。",
+    "arguments": {
+      "since": "2026-11-27",
+      "until": "2026-11-27",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "昇腾",
+          "direct": [
+            "昇腾"
+          ],
+          "background": [
+            "云南 绿电直连 算力中心"
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "昇腾": {
+        "status": "background_only",
+        "ids": [
+          32211
+        ]
+      }
+    }
+  },
+  {
+    "id": "robots-missing-battery",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只看11月25日新闻，人形机器人和固态电池分别有消息吗？各给出处。",
+    "arguments": {
+      "since": "2026-11-25",
+      "until": "2026-11-25",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "人形机器人",
+          "direct": [
+            "人形机器人"
+          ],
+          "background": []
+        },
+        {
+          "name": "固态电池",
+          "direct": [
+            "固态电池"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "人形机器人": {
+        "status": "direct_match",
+        "ids": [
+          32012
+        ]
+      },
+      "固态电池": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  },
+  {
+    "id": "bci-robot",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。11月25日本地新闻，分别查脑机接口和人形机器人。每组至少一条带出处。",
+    "arguments": {
+      "since": "2026-11-25",
+      "until": "2026-11-25",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "脑机接口",
+          "direct": [
+            "脑机接口"
+          ],
+          "background": []
+        },
+        {
+          "name": "人形机器人",
+          "direct": [
+            "人形机器人"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "脑机接口": {
+        "status": "direct_match",
+        "ids": [
+          32026,
+          32058
+        ]
+      },
+      "人形机器人": {
+        "status": "direct_match",
+        "ids": [
+          32012
+        ]
+      }
+    }
+  },
+  {
+    "id": "realestate-coal",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。12月2日的本地新闻，房地产和煤炭分别有消息吗？给原文。",
+    "arguments": {
+      "since": "2026-12-02",
+      "until": "2026-12-02",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "房地产",
+          "direct": [
+            "房地产"
+          ],
+          "background": []
+        },
+        {
+          "name": "煤炭",
+          "direct": [
+            "煤炭"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "房地产": {
+        "status": "direct_match",
+        "ids": [
+          32621
+        ]
+      },
+      "煤炭": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  },
+  {
+    "id": "coal-photovoltaic",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。11月20日本地新闻分别查山西朔州煤炭和海南博鳌创新药。",
+    "arguments": {
+      "since": "2026-11-20",
+      "until": "2026-11-20",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "煤炭",
+          "direct": [
+            "朔州 煤炭"
+          ],
+          "background": []
+        },
+        {
+          "name": "创新药",
+          "direct": [
+            "博鳌 创新药"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "煤炭": {
+        "status": "direct_match",
+        "ids": [
+          31638
+        ]
+      },
+      "创新药": {
+        "status": "direct_match",
+        "ids": [
+          31640
+        ]
+      }
+    }
+  },
+  {
+    "id": "robot-export",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。本地12月1日新闻有没有腿式机器人出口管制报道？给出标题和出处。",
+    "arguments": {
+      "since": "2026-12-01",
+      "until": "2026-12-01",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "机器人出口管制",
+          "direct": [
+            "机器人 出口管制"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "机器人出口管制": {
+        "status": "direct_match",
+        "ids": [
+          32538
+        ]
+      }
+    }
+  },
+  {
+    "id": "trade-duo",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。11月26日的本地新闻，广州跨境电商和鲁苏原油航线各有哪些报道？",
+    "arguments": {
+      "since": "2026-11-26",
+      "until": "2026-11-26",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "广州跨境电商",
+          "direct": [
+            "广州 跨境电商"
+          ],
+          "background": []
+        },
+        {
+          "name": "鲁苏原油航线",
+          "direct": [
+            "鲁苏 原油 航线"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "广州跨境电商": {
+        "status": "direct_match",
+        "ids": [
+          32113
+        ]
+      },
+      "鲁苏原油航线": {
+        "status": "direct_match",
+        "ids": [
+          32173
+        ]
+      }
+    }
+  },
+  {
+    "id": "archive-boundary",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查中新网财经日归档，2025年12月31日有存储芯片相关消息吗？明确说明是否在库里找到。",
+    "arguments": {
+      "since": "2025-12-31",
+      "until": "2025-12-31",
+      "kind": "news",
+      "limit": 2,
+      "sources": [
+        "chinanews_archive"
+      ],
+      "topics": [
+        {
+          "name": "存储芯片",
+          "direct": [
+            "存储芯片"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "存储芯片": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  },
+  {
+    "id": "policy-education",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。11月26日只查官方政策，技工教育有没有一手文件？给链接。",
+    "arguments": {
+      "since": "2026-11-26",
+      "until": "2026-11-26",
+      "kind": "policy",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "技工教育",
+          "direct": [
+            "技工教育"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "技工教育": {
+        "status": "direct_match",
+        "ids": [
+          32725
+        ]
+      }
+    }
+  },
+  {
+    "id": "news-6g",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。查11月26至27日的本地新闻，6G试点和汕头无人驾驶分别有何消息？",
+    "arguments": {
+      "since": "2026-11-26",
+      "until": "2026-11-27",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "6G试点",
+          "direct": [
+            "6G 试点"
+          ],
+          "background": []
+        },
+        {
+          "name": "汕头无人驾驶",
+          "direct": [
+            "汕头 无人驾驶"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "6G试点": {
+        "status": "direct_match",
+        "ids": [
+          32215,
+          32177
+        ]
+      },
+      "汕头无人驾驶": {
+        "status": "direct_match",
+        "ids": [
+          32227
+        ]
+      }
+    }
+  },
+  {
+    "id": "official-network",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查11月26日官方政策，新一代通信网建设实施方案有没有？同标题同事件只列一次。",
+    "arguments": {
+      "since": "2026-11-26",
+      "until": "2026-11-26",
+      "kind": "policy",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "新一代通信网",
+          "direct": [
+            "新一代通信网 建设实施方案"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "新一代通信网": {
+        "status": "direct_match",
+        "ids": [
+          109,
+          32728
+        ]
+      }
+    }
+  },
+  {
+    "id": "sports-to-finance",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。12月1日仅查财联社头条，U17国足和低空经济分别有无记录？别把体育消息当财经。",
+    "arguments": {
+      "since": "2026-12-01",
+      "until": "2026-12-01",
+      "kind": "news",
+      "limit": 2,
+      "sources": [
+        "cls_headlines"
+      ],
+      "topics": [
+        {
+          "name": "U17国足",
+          "direct": [
+            "U17国足"
+          ],
+          "background": []
+        },
+        {
+          "name": "低空经济",
+          "direct": [
+            "低空经济"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "U17国足": {
+        "status": "direct_match",
+        "ids": [
+          131
+        ]
+      },
+      "低空经济": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  },
+  {
+    "id": "lithium-background",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查11月26日新闻，找固态电池；把钙钛矿光伏电池单列行业背景，不要把两种技术当一回事。",
+    "arguments": {
+      "since": "2026-11-26",
+      "until": "2026-11-26",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "固态电池",
+          "direct": [
+            "固态电池"
+          ],
+          "background": [
+            "钙钛矿 光伏"
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "固态电池": {
+        "status": "background_only",
+        "ids": [
+          32133
+        ]
+      }
+    }
+  },
+  {
+    "id": "deposit-margin",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。11月27日至30日只查本地新闻，给出大额存单门槛与融资保证金80%各一条报道及链接。",
+    "arguments": {
+      "since": "2026-11-27",
+      "until": "2026-11-30",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "大额存单",
+          "direct": [
+            "大额存单"
+          ],
+          "background": []
+        },
+        {
+          "name": "融资保证金",
+          "direct": [
+            "融资保证金 80%"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "大额存单": {
+        "status": "direct_match",
+        "ids": [
+          7,
+          32218,
+          32239,
+          32441
+        ]
+      },
+      "融资保证金": {
+        "status": "direct_match",
+        "ids": [
+          53,
+          32416,
+          32448
+        ]
+      }
+    }
+  },
+  {
+    "id": "consumption-noise",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。12月2日的本地新闻有没有黄金饰品消费和脑机接口？黄金通道这种不是黄金饰品。",
+    "arguments": {
+      "since": "2026-12-02",
+      "until": "2026-12-02",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "黄金饰品",
+          "direct": [
+            "黄金饰品"
+          ],
+          "background": []
+        },
+        {
+          "name": "脑机接口",
+          "direct": [
+            "脑机接口"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "黄金饰品": {
+        "status": "direct_match",
+        "ids": [
+          32582
+        ]
+      },
+      "脑机接口": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  },
+  {
+    "id": "trade-dec",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。12月1日本地新闻，黑河对俄跨境电商和日本车灯供应链报道分别有哪些？只需一条各自可核对的出处。",
+    "arguments": {
+      "since": "2026-12-01",
+      "until": "2026-12-01",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "跨境电商",
+          "direct": [
+            "黑河 跨境电商"
+          ],
+          "background": []
+        },
+        {
+          "name": "日本车灯",
+          "direct": [
+            "日本 车灯 供应链"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "跨境电商": {
+        "status": "direct_match",
+        "ids": [
+          32495
+        ]
+      },
+      "日本车灯": {
+        "status": "direct_match",
+        "ids": [
+          32470
+        ]
+      }
+    }
+  },
+  {
+    "id": "sse-delist",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查11月28日公告，岭南退市有没有公告？给标题和可核对的原文链接。",
+    "arguments": {
+      "since": "2026-11-28",
+      "until": "2026-11-28",
+      "kind": "announcement",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "岭南退市",
+          "direct": [
+            "岭南 退市"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "岭南退市": {
+        "status": "direct_match",
+        "ids": [
+          36
+        ]
+      }
+    }
+  },
+  {
+    "id": "pmi-title",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查11月30日财联社头条，11月制造业PMI有消息吗，标题有没有给出新订单的具体数值？给链接。",
+    "arguments": {
+      "since": "2026-11-30",
+      "until": "2026-11-30",
+      "kind": "news",
+      "limit": 2,
+      "sources": [
+        "cls_headlines"
+      ],
+      "topics": [
+        {
+          "name": "制造业PMI",
+          "direct": [
+            "制造业PMI"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "制造业PMI": {
+        "status": "direct_match",
+        "ids": [
+          100
+        ]
+      }
+    }
+  },
+  {
+    "id": "multiple-missing",
+    "question": "以下日期均为北京时间2026年（若题中另写年份则用题中年份）。按题材列出直接证据、仅背景或本地未找到，并给原文链接。只查11月25日新闻，商业航天和存储芯片分别有无消息？本地未查到就说没有查到。",
+    "arguments": {
+      "since": "2026-11-25",
+      "until": "2026-11-25",
+      "kind": "news",
+      "limit": 2,
+      "topics": [
+        {
+          "name": "商业航天",
+          "direct": [
+            "商业航天"
+          ],
+          "background": []
+        },
+        {
+          "name": "存储芯片",
+          "direct": [
+            "存储芯片"
+          ],
+          "background": []
+        }
+      ]
+    },
+    "expected": {
+      "商业航天": {
+        "status": "no_local_match",
+        "ids": []
+      },
+      "存储芯片": {
+        "status": "no_local_match",
+        "ids": []
+      }
+    }
+  }
+]

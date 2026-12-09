@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/qwen_api_key.txt
+/.deps/
+/document-data/
+/elements-cache.json
+*.log

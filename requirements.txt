@@ -1,0 +1,4 @@
+tzdata
+beautifulsoup4
+PyMuPDF
+jieba==0.42.1
